@@ -1,0 +1,236 @@
+/* =========================================
+   RESPONSIVE STYLES
+   ========================================= */
+
+/* ===== EXTRA LARGE SCREENS (1920px+) ===== */
+@media (min-width: 1920px) {
+  :root {
+    --fs-hero: 140px;
+    --fs-section-title: 80px;
+    --container-max: 1600px;
+  }
+}
+
+/* ===== LARGE SCREENS (1440px - 1919px) ===== */
+@media (min-width: 1440px) and (max-width: 1919px) {
+  :root {
+    --container-padding: 80px;
+  }
+}
+
+/* ===== DESKTOP (1024px - 1439px) ===== */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  :root {
+    --container-padding: 60px;
+    --section-gap: 120px;
+  }
+}
+
+/* ===== TABLET (768px - 1023px) ===== */
+@media (min-width: 768px) and (max-width: 1023px) {
+  :root {
+    --container-padding: 40px;
+    --section-gap: 100px;
+    --fs-hero: 80px;
+    --fs-section-title: 48px;
+    --fs-card-title: 32px;
+  }
+  
+  /* Typography adjustments */
+  .section-title-large {
+    font-size: 56px;
+  }
+}
+
+/* ===== MOBILE LARGE (480px - 767px) ===== */
+@media (min-width: 480px) and (max-width: 767px) {
+  :root {
+    --container-padding: 24px;
+    --section-gap: 80px;
+    --fs-hero: 56px;
+    --fs-section-title: 40px;
+    --fs-card-title: 28px;
+    --fs-subheading: 18px;
+  }
+}
+
+/* ===== MOBILE (0 - 479px) ===== */
+@media (max-width: 479px) {
+  :root {
+    --container-padding: 20px;
+    --section-gap: 64px;
+    --fs-hero: 44px;
+    --fs-section-title: 32px;
+    --fs-card-title: 24px;
+    --fs-subheading: 16px;
+    --fs-body-large: 16px;
+  }
+  
+  /* Button adjustments */
+  .btn {
+    padding: 12px 24px;
+    font-size: 13px;
+  }
+  
+  .btn-large {
+    padding: 16px 32px;
+  }
+  
+  /* Section title adjustments */
+  .section-title-large {
+    font-size: 40px;
+  }
+}
+
+/* ===== LANDSCAPE MOBILE ===== */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: 100vh;
+    padding: var(--space-4xl) 0;
+  }
+  
+  .hero-title-word {
+    font-size: 48px;
+  }
+  
+  .hero-scroll-indicator {
+    display: none;
+  }
+  
+  .mobile-menu {
+    overflow-y: auto;
+  }
+  
+  .mobile-nav-link {
+    font-size: 28px;
+  }
+}
+
+/* ===== HIGH DPI / RETINA ===== */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Sharper borders on high DPI screens */
+  .service-card,
+  .portfolio-card-image,
+  .about-photo {
+    backface-visibility: hidden;
+  }
+}
+
+/* ===== TOUCH DEVICES ===== */
+@media (hover: none) and (pointer: coarse) {
+  /* Remove hover states on touch devices */
+  .nav-link::after {
+    display: none;
+  }
+  
+  .btn:hover {
+    transform: none;
+  }
+  
+  .card:hover {
+    transform: none;
+  }
+  
+  .portfolio-card:hover {
+    transform: none;
+  }
+  
+  .portfolio-card:hover .portfolio-card-image img {
+    transform: none;
+  }
+  
+  /* Always show overlay on touch */
+  .portfolio-card-overlay {
+    opacity: 1;
+  }
+  
+  /* Disable custom cursor */
+  .cursor,
+  .cursor-follower {
+    display: none !important;
+  }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+  .header,
+  .hero-video-wrapper,
+  .hero-overlay,
+  .hero-scroll-indicator,
+  .marquee-section,
+  .cursor,
+  .cursor-follower,
+  .preloader {
+    display: none !important;
+  }
+  
+  .hero {
+    height: auto;
+    min-height: auto;
+    background: white;
+    color: black;
+  }
+  
+  .hero-title-word {
+    color: black;
+  }
+  
+  .footer {
+    background: white;
+    color: black;
+  }
+  
+  a {
+    text-decoration: underline;
+  }
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .hero-video {
+    display: none;
+  }
+  
+  .marquee-track {
+    animation: none !important;
+  }
+  
+  .hero-blob {
+    animation: none !important;
+  }
+  
+  .scroll-dot {
+    animation: none !important;
+  }
+  
+  /* Show fallback for hero */
+  .hero-fallback-bg {
+    z-index: 0;
+  }
+}
+
+/* ===== DARK MODE PREFERENCE ===== */
+@media (prefers-color-scheme: dark) {
+  /* Note: The design is light-themed, but we could add dark mode support here */
+}
+
+/* ===== CONTRAST PREFERENCE ===== */
+@media (prefers-contrast: high) {
+  :root {
+    --text-muted: #444444;
+    --border-light: rgba(0, 0, 0, 0.3);
+  }
+  
+  .btn-primary {
+    border: 2px solid black;
+  }
+}

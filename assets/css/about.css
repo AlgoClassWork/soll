@@ -1,0 +1,141 @@
+/* =========================================
+   ABOUT SECTION - Broken Grid
+   ========================================= */
+
+.about {
+  padding: var(--section-gap) 0;
+  background: var(--bg-secondary);
+  overflow: hidden;
+}
+
+.about-container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+/* ===== GRID ===== */
+.about-grid {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+/* ===== WORDS ===== */
+.about-word {
+  position: absolute;
+  font-size: clamp(60px, 12vw, 160px);
+  font-weight: var(--fw-black);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  color: var(--text-primary);
+  text-transform: uppercase;
+  z-index: 1;
+  will-change: transform;
+  user-select: none;
+}
+
+.about-word-accent {
+  color: var(--accent-primary);
+}
+
+/* Outline variant */
+.about-word-outline {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--text-primary);
+}
+
+/* ===== PHOTOS ===== */
+.about-photo {
+  position: absolute;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  z-index: 2;
+  will-change: transform;
+  transition: transform var(--duration-normal) var(--ease-out);
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-photo:hover {
+  transform: scale(1.05) rotate(0deg) !important;
+  z-index: 3;
+}
+
+/* ===== DESCRIPTION ===== */
+.about-description {
+  position: relative;
+  max-width: 800px;
+  margin: var(--space-4xl) auto 0;
+  text-align: center;
+  z-index: 5;
+}
+
+.about-text {
+  font-size: var(--fs-subheading);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-relaxed);
+  color: var(--text-secondary);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .about-word {
+    font-size: clamp(48px, 10vw, 100px);
+  }
+  
+  .about-photo {
+    width: 150px !important;
+    height: 200px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: var(--space-4xl) 0;
+  }
+  
+  /* Switch to vertical layout on mobile */
+  .about-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-lg);
+    min-height: auto;
+  }
+  
+  .about-word {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    font-size: clamp(40px, 12vw, 60px);
+    text-align: center;
+  }
+  
+  .about-photo {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    width: 100% !important;
+    max-width: 300px;
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+    transform: rotate(0deg) !important;
+    margin: var(--space-md) 0;
+  }
+  
+  .about-description {
+    margin-top: var(--space-2xl);
+  }
+  
+  .about-text {
+    font-size: var(--fs-body-large);
+  }
+}

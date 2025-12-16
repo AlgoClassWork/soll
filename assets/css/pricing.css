@@ -1,0 +1,132 @@
+/* =========================================
+   PRICING SECTION
+   ========================================= */
+
+.pricing {
+  padding: var(--section-gap) 0;
+  background: var(--bg-primary);
+}
+
+.pricing-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+/* ===== HEADER ===== */
+.pricing-header {
+  text-align: center;
+  margin-bottom: var(--space-4xl);
+}
+
+.pricing-subtitle {
+  font-size: var(--fs-body-large);
+  font-weight: var(--fw-regular);
+  color: var(--text-muted);
+  margin-top: var(--space-md);
+}
+
+/* ===== PRICING LIST ===== */
+.pricing-list {
+  margin-bottom: var(--space-4xl);
+}
+
+/* ===== PRICING ROW ===== */
+.pricing-row {
+  display: flex;
+  align-items: baseline;
+  padding: var(--space-xl) 0;
+  border-bottom: 1px solid var(--border-light);
+  transition: padding-left var(--duration-normal) var(--ease-out);
+}
+
+.pricing-row:first-child {
+  border-top: 1px solid var(--border-light);
+}
+
+.pricing-row:hover {
+  padding-left: var(--space-lg);
+}
+
+.pricing-row:hover .pricing-price {
+  color: var(--accent-primary);
+}
+
+/* ===== SERVICE NAME ===== */
+.pricing-service {
+  font-size: var(--fs-subheading);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-wide);
+  flex-shrink: 0;
+}
+
+/* ===== DOTS ===== */
+.pricing-dots {
+  flex: 1;
+  height: 0;
+  border-bottom: 2px dotted var(--border-light);
+  margin: 0 var(--space-lg);
+  align-self: center;
+}
+
+/* ===== PRICE ===== */
+.pricing-price {
+  font-size: var(--fs-body-large);
+  font-weight: var(--fw-medium);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+/* ===== CTA ===== */
+.pricing-cta {
+  text-align: center;
+}
+
+.pricing-cta-text {
+  font-size: var(--fs-body-large);
+  font-weight: var(--fw-regular);
+  color: var(--text-muted);
+  margin-bottom: var(--space-xl);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .pricing {
+    padding: var(--space-4xl) 0;
+  }
+  
+  .pricing-header {
+    margin-bottom: var(--space-2xl);
+  }
+  
+  .pricing-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    padding: var(--space-lg) 0;
+  }
+  
+  .pricing-row:hover {
+    padding-left: 0;
+  }
+  
+  .pricing-dots {
+    display: none;
+  }
+  
+  .pricing-service {
+    font-size: var(--fs-body-large);
+  }
+  
+  .pricing-price {
+    font-size: var(--fs-body);
+    color: var(--accent-primary);
+  }
+  
+  .pricing-cta {
+    margin-top: var(--space-2xl);
+  }
+}

@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title>Soll Agency — Marketing That Moves</title>
+  <meta name="title" content="Soll Agency — Marketing That Moves">
+  <meta name="description" content="We are a creative marketing agency specializing in brand strategy, content creation, and digital storytelling. Let's make your brand impossible to ignore.">
+  <meta name="keywords" content="marketing agency, brand strategy, content creation, social media, video production">
+  <meta name="author" content="Soll Agency">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://soll.agency/">
+  <meta property="og:title" content="Soll Agency — Marketing That Moves">
+  <meta property="og:description" content="We are a creative marketing agency specializing in brand strategy, content creation, and digital storytelling.">
+  <meta property="og:image" content="https://soll.agency/og-image.jpg">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://soll.agency/">
+  <meta property="twitter:title" content="Soll Agency — Marketing That Moves">
+  <meta property="twitter:description" content="We are a creative marketing agency specializing in brand strategy, content creation, and digital storytelling.">
+  
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#FFFFFF">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <span class="preloader-text">SOLL</span>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <!-- Logo -->
+      <a href="#hero" class="header-logo">
+        <svg class="logo-svg" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 30C10 30 15 35 25 35C35 35 40 28 40 22C40 16 35 12 25 10C15 8 10 5 10 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <text x="45" y="28" font-family="DM Sans" font-weight="700" font-size="18" fill="currentColor">SOLL</text>
+        </svg>
+      </a>
+
+      <!-- Navigation -->
+      <nav class="header-nav" id="header-nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="header-cta btn btn-primary">Let's Talk</a>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-nav">
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item"><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li class="mobile-nav-item"><a href="#portfolio" class="mobile-nav-link">Portfolio</a></li>
+        <li class="mobile-nav-item"><a href="#pricing" class="mobile-nav-link">Pricing</a></li>
+        <li class="mobile-nav-item"><a href="#about" class="mobile-nav-link">About</a></li>
+      </ul>
+      <a href="#contact" class="mobile-cta btn btn-primary">Let's Talk</a>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <!-- Video Background -->
+      <div class="hero-video-wrapper">
+        <video 
+          class="hero-video"
+          autoplay 
+          muted 
+          loop 
+          playsinline
+          poster="assets/images/hero-poster.jpg"
+        >
+          <source src="assets/videos/hero-video.webm" type="video/webm">
+          <source src="assets/videos/hero-video.mp4" type="video/mp4">
+        </video>
+        <!-- Fallback gradient background if no video -->
+        <div class="hero-fallback-bg"></div>
+      </div>
+      
+      <!-- Overlay -->
+      <div class="hero-overlay"></div>
+      
+      <!-- Gradient Blobs -->
+      <div class="hero-blob blob-blue"></div>
+      <div class="hero-blob blob-peach"></div>
+      
+      <!-- Content -->
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="hero-title-line">
+            <span class="hero-title-word" data-animation="hero-word">SLEEK</span>
+          </span>
+          <span class="hero-title-line">
+            <span class="hero-title-word" data-animation="hero-word">SMART</span>
+          </span>
+          <span class="hero-title-line">
+            <span class="hero-title-word" data-animation="hero-word">SOLL</span>
+          </span>
+        </h1>
+        <p class="hero-subtitle" data-animation="fade-up">Storytelling For Your Brand</p>
+      </div>
+      
+      <!-- Scroll Indicator -->
+      <div class="hero-scroll-indicator" data-animation="fade-in">
+        <span class="scroll-text">Scroll</span>
+        <div class="scroll-line">
+          <div class="scroll-dot"></div>
+        </div>
+      </div>
+      
+      <!-- Year Badge -->
+      <span class="hero-year" data-animation="fade-in">© 2027</span>
+      
+      <!-- Curved Edge -->
+      <div class="hero-curve">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,120 L0,60 Q720,0 1440,60 L1440,120 Z" fill="var(--bg-primary)"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="marquee-section" id="clients">
+      <p class="marquee-title" data-animation="fade-up">We Worked With</p>
+      
+      <!-- Row 1: moves left -->
+      <div class="marquee-row">
+        <div class="marquee-track">
+          <div class="marquee-item"><span class="marquee-logo">LAND ROVER</span></div>
+          <div class="marquee-item"><span class="marquee-logo">DJI</span></div>
+          <div class="marquee-item"><span class="marquee-logo">NIKE</span></div>
+          <div class="marquee-item"><span class="marquee-logo">APPLE</span></div>
+          <div class="marquee-item"><span class="marquee-logo">SPOTIFY</span></div>
+          <div class="marquee-item"><span class="marquee-logo">NETFLIX</span></div>
+          <!-- Duplicate for seamless loop -->
+          <div class="marquee-item"><span class="marquee-logo">LAND ROVER</span></div>
+          <div class="marquee-item"><span class="marquee-logo">DJI</span></div>
+          <div class="marquee-item"><span class="marquee-logo">NIKE</span></div>
+          <div class="marquee-item"><span class="marquee-logo">APPLE</span></div>
+          <div class="marquee-item"><span class="marquee-logo">SPOTIFY</span></div>
+          <div class="marquee-item"><span class="marquee-logo">NETFLIX</span></div>
+        </div>
+      </div>
+      
+      <!-- Row 2: moves right -->
+      <div class="marquee-row marquee-row-reverse">
+        <div class="marquee-track">
+          <div class="marquee-item"><span class="marquee-logo">SAMSUNG</span></div>
+          <div class="marquee-item"><span class="marquee-logo">ADIDAS</span></div>
+          <div class="marquee-item"><span class="marquee-logo">BMW</span></div>
+          <div class="marquee-item"><span class="marquee-logo">SONY</span></div>
+          <div class="marquee-item"><span class="marquee-logo">PUMA</span></div>
+          <div class="marquee-item"><span class="marquee-logo">TESLA</span></div>
+          <!-- Duplicate for seamless loop -->
+          <div class="marquee-item"><span class="marquee-logo">SAMSUNG</span></div>
+          <div class="marquee-item"><span class="marquee-logo">ADIDAS</span></div>
+          <div class="marquee-item"><span class="marquee-logo">BMW</span></div>
+          <div class="marquee-item"><span class="marquee-logo">SONY</span></div>
+          <div class="marquee-item"><span class="marquee-logo">PUMA</span></div>
+          <div class="marquee-item"><span class="marquee-logo">TESLA</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="services-container">
+        <div class="services-header">
+          <div class="services-header-left" data-animation="fade-up">
+            <span class="section-label">What We Do</span>
+            <h2 class="section-title">Services</h2>
+          </div>
+          <div class="services-header-right" data-animation="fade-up">
+            <p class="services-subtitle">We blend creativity with strategy to deliver marketing that actually moves the needle.</p>
+          </div>
+        </div>
+        
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card">
+            <span class="service-card-number">01</span>
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Brand Strategy</h3>
+              <p class="service-card-description">We don't just build brands. We make them impossible to ignore. Strategic positioning that resonates.</p>
+              <div class="service-card-tags">
+                <span class="service-tag">Positioning</span>
+                <span class="service-tag">Identity</span>
+                <span class="service-tag">Voice</span>
+              </div>
+            </div>
+            <div class="service-card-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+              </svg>
+            </div>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="service-card">
+            <span class="service-card-number">02</span>
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+            </div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Content Creation</h3>
+              <p class="service-card-description">From concept to execution, we craft content that converts. Every piece tells your story.</p>
+              <div class="service-card-tags">
+                <span class="service-tag">Copywriting</span>
+                <span class="service-tag">Design</span>
+                <span class="service-tag">Photo</span>
+              </div>
+            </div>
+            <div class="service-card-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+              </svg>
+            </div>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="service-card">
+            <span class="service-card-number">03</span>
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 01-3.46 0"/>
+              </svg>
+            </div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Social Media</h3>
+              <p class="service-card-description">Your audience is scrolling. Let's make them stop. Engaging presence across all platforms.</p>
+              <div class="service-card-tags">
+                <span class="service-tag">Strategy</span>
+                <span class="service-tag">Management</span>
+                <span class="service-tag">Growth</span>
+              </div>
+            </div>
+            <div class="service-card-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+              </svg>
+            </div>
+          </div>
+          
+          <!-- Card 4 -->
+          <div class="service-card">
+            <span class="service-card-number">04</span>
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Paid Advertising</h3>
+              <p class="service-card-description">Precision targeting. Maximum ROI. Zero wasted spend. Data-driven campaigns that deliver.</p>
+              <div class="service-card-tags">
+                <span class="service-tag">Meta Ads</span>
+                <span class="service-tag">Google</span>
+                <span class="service-tag">TikTok</span>
+              </div>
+            </div>
+            <div class="service-card-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+              </svg>
+            </div>
+          </div>
+          
+          <!-- Card 5 -->
+          <div class="service-card">
+            <span class="service-card-number">05</span>
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <polygon points="23 7 16 12 23 17 23 7"/>
+                <rect x="1" y="5" width="15" height="14" rx="2"/>
+              </svg>
+            </div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Video Production</h3>
+              <p class="service-card-description">Cinematic quality. Marketing precision. From reels to commercials that captivate.</p>
+              <div class="service-card-tags">
+                <span class="service-tag">Reels</span>
+                <span class="service-tag">Commercials</span>
+                <span class="service-tag">Motion</span>
+              </div>
+            </div>
+            <div class="service-card-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+              </svg>
+            </div>
+          </div>
+          
+          <!-- Card 6 - CTA Card -->
+          <div class="service-card">
+            <span class="service-card-number">06</span>
+            <div class="service-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+              </svg>
+            </div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Consulting</h3>
+              <p class="service-card-description">Not sure where to start? Let's talk. Expert guidance to unlock your brand's potential.</p>
+              <div class="service-card-tags">
+                <span class="service-tag">Audit</span>
+                <span class="service-tag">Strategy</span>
+                <span class="service-tag">Coaching</span>
+              </div>
+            </div>
+            <div class="service-card-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+      <div class="portfolio-header">
+        <div class="portfolio-title-wrapper" data-animation="fade-up">
+          <span class="section-label">Our Work</span>
+          <h2 class="section-title section-title-large">Selected<br>Works</h2>
+        </div>
+        <div class="portfolio-nav">
+          <button class="portfolio-arrow portfolio-arrow-prev" aria-label="Previous">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+          </button>
+          <button class="portfolio-arrow portfolio-arrow-next" aria-label="Next">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+      
+      <div class="portfolio-carousel" id="portfolio-carousel">
+        <!-- Project 1 -->
+        <article class="portfolio-card">
+          <div class="portfolio-card-image">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=1067&fit=crop" alt="Culinary Brand Campaign" loading="lazy">
+            <div class="portfolio-card-overlay">
+              <p class="portfolio-card-tagline">"The bite you've been dreaming of"</p>
+              <span class="portfolio-card-cta">
+                View Case
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <h3 class="portfolio-card-name">Sushi Master</h3>
+            <span class="portfolio-card-category">Food & Beverage</span>
+          </div>
+        </article>
+        
+        <!-- Project 2 -->
+        <article class="portfolio-card">
+          <div class="portfolio-card-image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=1067&fit=crop" alt="Fashion Brand" loading="lazy">
+            <div class="portfolio-card-overlay">
+              <p class="portfolio-card-tagline">"Style that speaks volumes"</p>
+              <span class="portfolio-card-cta">
+                View Case
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <h3 class="portfolio-card-name">Luxe Fashion</h3>
+            <span class="portfolio-card-category">Fashion</span>
+          </div>
+        </article>
+        
+        <!-- Project 3 -->
+        <article class="portfolio-card">
+          <div class="portfolio-card-image">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&h=1067&fit=crop" alt="Automotive Campaign" loading="lazy">
+            <div class="portfolio-card-overlay">
+              <p class="portfolio-card-tagline">"Drive your ambitions"</p>
+              <span class="portfolio-card-cta">
+                View Case
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <h3 class="portfolio-card-name">Auto Elite</h3>
+            <span class="portfolio-card-category">Automotive</span>
+          </div>
+        </article>
+        
+        <!-- Project 4 -->
+        <article class="portfolio-card">
+          <div class="portfolio-card-image">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&h=1067&fit=crop" alt="Tech Product Launch" loading="lazy">
+            <div class="portfolio-card-overlay">
+              <p class="portfolio-card-tagline">"Sound beyond limits"</p>
+              <span class="portfolio-card-cta">
+                View Case
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <h3 class="portfolio-card-name">AudioMax Pro</h3>
+            <span class="portfolio-card-category">Technology</span>
+          </div>
+        </article>
+        
+        <!-- Project 5 -->
+        <article class="portfolio-card">
+          <div class="portfolio-card-image">
+            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&h=1067&fit=crop" alt="Beverage Brand" loading="lazy">
+            <div class="portfolio-card-overlay">
+              <p class="portfolio-card-tagline">"Taste the extraordinary"</p>
+              <span class="portfolio-card-cta">
+                View Case
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <h3 class="portfolio-card-name">Craft Cocktails</h3>
+            <span class="portfolio-card-category">Beverage</span>
+          </div>
+        </article>
+        
+        <!-- Project 6 -->
+        <article class="portfolio-card">
+          <div class="portfolio-card-image">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=1067&fit=crop" alt="Retail Brand" loading="lazy">
+            <div class="portfolio-card-overlay">
+              <p class="portfolio-card-tagline">"Shopping reimagined"</p>
+              <span class="portfolio-card-cta">
+                View Case
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <h3 class="portfolio-card-name">Urban Store</h3>
+            <span class="portfolio-card-category">Retail</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about-container">
+        <div class="about-grid">
+          <!-- Words -->
+          <span class="about-word" data-speed="0.2" style="top: 5%; left: 5%;">WE</span>
+          <span class="about-word" data-speed="0.3" style="top: 15%; right: 10%;">ARE</span>
+          <span class="about-word" data-speed="0.15" style="top: 35%; left: 15%;">SHAPING</span>
+          <span class="about-word" data-speed="0.25" style="top: 50%; right: 20%;">THE</span>
+          <span class="about-word" data-speed="0.2" style="top: 65%; left: 10%;">FUTURE</span>
+          <span class="about-word" data-speed="0.3" style="top: 75%; right: 5%;">OF</span>
+          <span class="about-word about-word-accent" data-speed="0.1" style="top: 85%; left: 25%;">BRANDS</span>
+          
+          <!-- Photos -->
+          <div class="about-photo" data-speed="0.4" style="top: 10%; left: 35%; width: 200px; height: 260px; transform: rotate(-3deg);">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&h=520&fit=crop" alt="Team working">
+          </div>
+          <div class="about-photo" data-speed="0.3" style="top: 40%; left: 55%; width: 180px; height: 240px; transform: rotate(2deg);">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=360&h=480&fit=crop" alt="Creative process">
+          </div>
+          <div class="about-photo" data-speed="0.5" style="top: 60%; left: 5%; width: 160px; height: 200px; transform: rotate(-2deg);">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=320&h=400&fit=crop" alt="Strategy session">
+          </div>
+          <div class="about-photo" data-speed="0.35" style="top: 80%; right: 25%; width: 190px; height: 250px; transform: rotate(3deg);">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=380&h=500&fit=crop" alt="Team meeting">
+          </div>
+        </div>
+        
+        <!-- Description -->
+        <div class="about-description" data-animation="fade-up">
+          <p class="about-text">
+            We are a team of creatives, strategists, and storytellers who believe that great marketing is art. 
+            Every brand has a story worth telling — we're here to make sure the world hears it.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+      <div class="pricing-container">
+        <div class="pricing-header" data-animation="fade-up">
+          <span class="section-label">Investment</span>
+          <h2 class="section-title">Pricing</h2>
+          <p class="pricing-subtitle">Transparent pricing. No hidden fees.</p>
+        </div>
+        
+        <div class="pricing-list">
+          <div class="pricing-row" data-animation="fade-up">
+            <span class="pricing-service">Brand Strategy</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">from $2,500</span>
+          </div>
+          
+          <div class="pricing-row" data-animation="fade-up">
+            <span class="pricing-service">Content Creation</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">from $1,500</span>
+          </div>
+          
+          <div class="pricing-row" data-animation="fade-up">
+            <span class="pricing-service">Social Media Management</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">from $2,000/mo</span>
+          </div>
+          
+          <div class="pricing-row" data-animation="fade-up">
+            <span class="pricing-service">Paid Advertising</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">from $1,000 + ad spend</span>
+          </div>
+          
+          <div class="pricing-row" data-animation="fade-up">
+            <span class="pricing-service">Video Production</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">from $3,000</span>
+          </div>
+          
+          <div class="pricing-row" data-animation="fade-up">
+            <span class="pricing-service">Photo Production</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">from $1,500</span>
+          </div>
+          
+          <div class="pricing-row" data-animation="fade-up">
+            <span class="pricing-service">Full-Service Retainer</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">Custom</span>
+          </div>
+        </div>
+        
+        <div class="pricing-cta" data-animation="fade-up">
+          <p class="pricing-cta-text">Every project is unique. Let's discuss yours.</p>
+          <a href="#contact" class="btn btn-primary btn-large">Get a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Modal Trigger Area -->
+    <div id="contact"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer-cta">
+      <h2 class="footer-cta-title" data-animation="fade-up">
+        <span>Let's Create</span>
+        <span>Something</span>
+        <span>Great</span>
+      </h2>
+      <a href="mailto:hello@soll.agency" class="btn btn-primary btn-large footer-cta-btn" data-animation="fade-up">Get in Touch</a>
+    </div>
+    
+    <div class="footer-links">
+      <div class="footer-column">
+        <h4 class="footer-column-title">Contact</h4>
+        <a href="mailto:hello@soll.agency" class="footer-link footer-email">hello@soll.agency</a>
+        <a href="tel:+12345678900" class="footer-link">+1 234 567 8900</a>
+        <p class="footer-link">New York, NY</p>
+      </div>
+      
+      <div class="footer-column">
+        <h4 class="footer-column-title">Navigation</h4>
+        <a href="#hero" class="footer-link">Home</a>
+        <a href="#services" class="footer-link">Services</a>
+        <a href="#portfolio" class="footer-link">Portfolio</a>
+        <a href="#pricing" class="footer-link">Pricing</a>
+        <a href="#about" class="footer-link">About</a>
+      </div>
+      
+      <div class="footer-column">
+        <h4 class="footer-column-title">Social</h4>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="footer-link">Instagram</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+        <a href="https://behance.net" target="_blank" rel="noopener" class="footer-link">Behance</a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener" class="footer-link">Dribbble</a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <a href="#hero" class="footer-logo">
+        <svg class="logo-svg" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 30C10 30 15 35 25 35C35 35 40 28 40 22C40 16 35 12 25 10C15 8 10 5 10 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <text x="45" y="28" font-family="DM Sans" font-weight="700" font-size="18" fill="currentColor">SOLL</text>
+        </svg>
+      </a>
+      <p class="footer-copyright">© 2027 Soll Agency. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <!-- Main JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
